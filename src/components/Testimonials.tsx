@@ -19,7 +19,7 @@ export const Testimonials: React.FC = () => {
     {
       quote:
         'Robin possesses a unique eye for technical UI design. He turned wireframes into a fully responsive, pixel-perfect user interface that represents our products beautifully.',
-      author: 'vishna prakash',
+      author: 'vaishna prakash',
       role: 'Asst. Professor, ECR Group of Institutions',
     },
     {
